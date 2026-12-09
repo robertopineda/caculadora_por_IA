@@ -1,0 +1,18 @@
+# Entorno virtual
+.venv/
+venv/
+
+# Caché de Python y pytest
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Configuración local de Streamlit y Claude Code
+.streamlit/secrets.toml
+.claude/settings.local.json
+
+# Sistema operativo / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
