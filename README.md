@@ -49,8 +49,8 @@ Requisitos: **Python 3.10 o superior**. Se probó con Python 3.14.3.
 
 ```bash
 # 1. Clonar el repositorio
-git clone https://github.com/<tu-usuario>/calculadora-desarrollada-por-IA.git
-cd calculadora-desarrollada-por-IA
+git clone https://github.com/<tu-usuario>/caculadora_por_IA.git
+cd caculadora_por_IA
 
 # 2. Crear y activar un entorno virtual
 python -m venv .venv
